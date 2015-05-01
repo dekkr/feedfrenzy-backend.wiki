@@ -1,5 +1,3 @@
-##Use case 1: Page with links to articles
-
 For pages which contain links to articles, first create a list of article links, by parsing the start page and generating urls.
 
 Post a page 
