@@ -8,27 +8,27 @@ Example input json
  ``` json
  {
      "url": "http://www.infoq.com/news/",
-     "indexActions": [
-         {
-             "actionOrder": 1,
-             "actionType": "css-selector",
-             "actionTemplate": "#content > div > h2 > a",
-             "actionOutputVariable": "anchor",
-             "actionReplaceWith": ""
-         },
-         {
-             "actionOrder": 2,
-             "actionType": "attribute",
-             "actionInput": "anchor",
-             "actionTemplate": "href",
-             "actionOutputVariable": "uri"
-         },
-         {
-             "actionOrder": 3,
-             "actionType": "template",
-             "actionTemplate": "http://www.infoq.com${uri}"
-         }
-     ]
+    "indexActions": [
+        {
+            "order": 1,
+            "actionType": "css-selector",
+            "template": "#content > div > h2 > a",
+            "outputVariable": "anchor",
+            "replaceWith": ""
+        },
+        {
+            "order": 2,
+            "actionType": "attribute",
+            "inputVariable": "anchor",
+            "template": "href",
+            "outputVariable": "uri"
+        },
+        {
+            "order": 3,
+            "actionType": "template",
+            "template": "http://www.infoq.com${uri}"
+        }
+    ]
  }
  ```
 
