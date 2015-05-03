@@ -40,7 +40,8 @@ Example output json
         "http://www.infoq.com/news/2015/04/EF-7",
         "http://www.infoq.com/news/2015/03/microservices-logical-services"
     ]
-}```
+}
+```
 
 With each article link, the createArticle rest call can be used, to get a complete article
 
