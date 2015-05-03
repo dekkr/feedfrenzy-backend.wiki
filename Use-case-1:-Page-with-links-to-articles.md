@@ -36,21 +36,11 @@ Example output json
 ``` json
 {
     "urls": [
-        {
-            "url": "http://www.infoq.com/news/2015/04/benefits-continuous-testing"
-        },
-        {
-            "url": "http://www.infoq.com/news/2015/04/EF-7"
-        },
-        {
-            "url": "http://www.infoq.com/news/2015/03/microservices-logical-services"
-        },
-        {
-            "url": "http://www.infoq.com/news/2015/04/scaling-microservices-gilt"
-        }
+        "http://www.infoq.com/news/2015/04/benefits-continuous-testing",
+        "http://www.infoq.com/news/2015/04/EF-7",
+        "http://www.infoq.com/news/2015/03/microservices-logical-services"
     ]
-}
-```
+}```
 
 With each article link, the createArticle rest call can be used, to get a complete article
 
