@@ -7,12 +7,12 @@ Post a page
 Example input json 
  ``` json
 {
-     "url": "http://docs.scala-lang.org/tutorials/",
+     "url": "https://www.eff.org/deeplinks",
      "indexActions": [
          {
              "order": 1,
              "actionType": "split",
-             "template": "li.tour-of-scala > a",
+             "template": "div.views-field-view-node > span.field-content > a",
              "outputVariable": "anchor"
          },
          {
@@ -28,40 +28,16 @@ Example input json
 Example output json
 ``` json
 {
-    "urls": [
-        "http://docs.scala-lang.org/tutorials/tour/tour-of-scala.html",
-        "http://docs.scala-lang.org/tutorials/tour/abstract-types.html",
-        "http://docs.scala-lang.org/tutorials/tour/annotations.html",
-        "http://docs.scala-lang.org/tutorials/tour/classes.html",
-        "http://docs.scala-lang.org/tutorials/tour/case-classes.html",
-        "http://docs.scala-lang.org/tutorials/tour/compound-types.html",
-        "http://docs.scala-lang.org/tutorials/tour/sequence-comprehensions.html",
-        "http://docs.scala-lang.org/tutorials/tour/extractor-objects.html",
-        "http://docs.scala-lang.org/tutorials/tour/generic-classes.html",
-        "http://docs.scala-lang.org/tutorials/tour/implicit-parameters.html",
-        "http://docs.scala-lang.org/tutorials/tour/inner-classes.html",
-        "http://docs.scala-lang.org/tutorials/tour/mixin-class-composition.html",
-        "http://docs.scala-lang.org/tutorials/tour/nested-functions.html",
-        "http://docs.scala-lang.org/tutorials/tour/anonymous-function-syntax.html",
-        "http://docs.scala-lang.org/tutorials/tour/currying.html",
-        "http://docs.scala-lang.org/tutorials/tour/automatic-closures.html",
-        "http://docs.scala-lang.org/tutorials/tour/operators.html",
-        "http://docs.scala-lang.org/tutorials/tour/higher-order-functions.html",
-        "http://docs.scala-lang.org/tutorials/tour/pattern-matching.html",
-        "http://docs.scala-lang.org/tutorials/tour/polymorphic-methods.html",
-        "http://docs.scala-lang.org/tutorials/tour/regular-expression-patterns.html",
-        "http://docs.scala-lang.org/tutorials/tour/traits.html",
-        "http://docs.scala-lang.org/tutorials/tour/upper-type-bounds.html",
-        "http://docs.scala-lang.org/tutorials/tour/lower-type-bounds.html",
-        "http://docs.scala-lang.org/tutorials/tour/explicitly-typed-self-references.html",
-        "http://docs.scala-lang.org/tutorials/tour/local-type-inference.html",
-        "http://docs.scala-lang.org/tutorials/tour/unified-types.html",
-        "http://docs.scala-lang.org/tutorials/tour/variances.html",
-        "http://docs.scala-lang.org/tutorials/tour/views.html",
-        "http://docs.scala-lang.org/tutorials/tour/xml-processing.html",
-        "http://docs.scala-lang.org/tutorials/tour/default-parameter-values.html",
-        "http://docs.scala-lang.org/tutorials/tour/named-parameters.html"
-    ]
+  "urls": [
+    "https://www.eff.org/deeplinks/2015/10/trade-officials-announce-conclusion-tpp-now-real-fight-begins",
+    "https://www.eff.org/deeplinks/2015/10/global-coalition-facebook-authentic-names-are-authentically-dangerous-your-users",
+    "https://www.eff.org/deeplinks/2015/10/breaking-section-230s-intermediary-liability-protections-wont-fix-harassment",
+    "https://www.eff.org/deeplinks/2015/10/eff-urges-california-supreme-court-hear-bad-rap-lyrics-case",
+    "https://www.eff.org/deeplinks/2015/09/meet-shahid-buttar-helping-eff-fight-digital-rights-your-hometown",
+    "https://www.eff.org/deeplinks/2015/09/argentina-proposes-100-year-plus-copyright-extension-photography",
+    "https://www.eff.org/deeplinks/2015/09/defending-against-overreaching-surveillance-ethiopia-surveillance-self-defense-n-0",
+    "https://www.eff.org/node/88081"
+  ]
 }
 ```
 
