@@ -8,7 +8,7 @@ Example input json
  ``` json
 {
      "url": "https://www.eff.org/deeplinks",
-     "indexActions": [
+     "actions": [
          {
              "order": 1,
              "actionType": "split",
