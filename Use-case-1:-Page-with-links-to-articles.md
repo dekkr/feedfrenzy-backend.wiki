@@ -44,6 +44,7 @@ Example output json
 With each article link, the createArticle rest call can be used, to get a complete article
 
 ```POST /v1/createArticle```
+
 Input
 
 ```json
